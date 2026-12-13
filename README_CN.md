@@ -11,7 +11,7 @@
 <br />
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-37-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-43-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/hesamsheikh/awesome-openclaw-usecases?label=Last%20Update&style=flat-square)
 [![Discord](https://img.shields.io/badge/Discord-Open%20Source%20AI%20Builders-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/vtJykN3t)
 </div>
@@ -35,6 +35,7 @@
 | [每日 YouTube 摘要](usecases/daily-youtube-digest.md) | 获取你关注频道的每日新视频摘要 —— 不错过你关注创作者的任何内容。 |
 | [X 账号分析](usecases/x-account-analysis.md) | 获取你的 X 账号的定性分析。|
 | [多源科技新闻摘要](usecases/multi-source-tech-news-digest.md) | 自动聚合和分发来自 109+ 来源（RSS、Twitter/X、GitHub、网页搜索）的质量评分科技新闻。 |
+| [X/Twitter 自动化](usecases/x-twitter-automation.md) | 通过 TweetClaw 插件在聊天中发帖、回复、搜索和跟踪账号动态。 |
 
 ## 创意与构建
 
@@ -45,7 +46,7 @@
 | [多智能体内容工厂](usecases/content-factory.md) | 在 Discord 中运行多智能体内容流水线 —— 研究、写作和缩略图智能体在专用频道中协同工作。 |
 | [自主游戏开发流水线](usecases/autonomous-game-dev-pipeline.md) | 教育游戏开发的完整生命周期管理：从待办事项选择到实现、注册、文档和 git 提交。强制执行"Bug 优先"政策。 |
 | [播客制作流水线](usecases/podcast-production-pipeline.md) | 自动化完整的播客工作流程 —— 嘉宾研究、节目大纲、节目笔记和社交媒体推广 —— 从选题到可发布的素材。 |
-| [习惯追踪与签到](usecases/habit-tracker-checkins.md) | 带有主动提醒和目标调整的代理驱动习惯追踪器。 |
+| [聊天式视频剪辑](usecases/ai-video-editing.md) | 用文字指定剪切、拼接、配乐、字幕、调色或竖屏裁切操作。 |
 
 ## 基础设施与 DevOps
 
@@ -76,6 +77,8 @@
 | [定制早间简报](usecases/custom-morning-brief.md) | 获取完全定制的每日简报 —— 新闻、任务、内容草稿和 AI 推荐的操作 —— 每天早上通过短信发送给你。 |
 | [第二大脑](usecases/second-brain.md) | 向机器人发送任何内容来记住它，然后在自定义的 Next.js 仪表板中搜索你的所有记忆。 |
 | [活动嘉宾确认](usecases/event-guest-confirmation.md) | 逐一呼叫活动嘉宾名单以确认出席、收集备注并编译摘要 —— 通过 AI 语音通话完全自动化。 |
+| [电话通知](usecases/phone-call-notifications.md) | 通过可双向通话的来电接收晨报、降价提醒和紧急邮件通知。 |
+| [本地 CRM](usecases/local-crm-framework.md) | 使用 DenchClaw 在本地管理客户与销售流程，结合 DuckDB、浏览器自动化和自然语言查询。 |
 | [自动会议笔记与行动项](usecases/meeting-notes-action-items.md) | 将会议记录转换为结构化摘要，并自动在 Jira、Linear 或 Todoist 中创建任务 —— 分配给正确的人。 |
 | [习惯追踪与责任教练](usecases/habit-tracker-accountability-coach.md) | 通过 Telegram 或 SMS 进行主动每日签到，追踪习惯、保持连续记录，并根据你的进度调整语气。 |
 
@@ -88,6 +91,9 @@
 | [市场研究与产品工厂](usecases/market-research-product-factory.md) | 使用 Last 30 Days 技能从 Reddit 和 X 挖掘真实痛点，然后让 OpenClaw 构建解决它们的 MVP。 |
 | [语义记忆搜索](usecases/semantic-memory-search.md) | 使用混合检索和自动同步，为你的 OpenClaw markdown 记忆文件添加向量驱动的语义搜索。 |
 | [构建前想法验证器](usecases/pre-build-idea-validator.md) | 在构建任何新东西之前自动扫描 GitHub、HN、npm、PyPI 和 Product Hunt —— 如果领域拥挤则停止，如果开放则继续。 |
+| [arXiv 论文阅读](usecases/arxiv-paper-reader.md) | 按论文编号获取内容、浏览章节、比较摘要，并在对话中提问。 |
+| [LaTeX 论文写作](usecases/latex-paper-writing.md) | 在对话中编写并编译 LaTeX 论文，直接预览生成的 PDF。 |
+| [Hugging Face 热门论文发现](usecases/hf-papers-research-discovery.md) | 按社区投票筛选热门机器学习论文，再通过 arXiv 深读。 |
 
 ## 金融与交易
 
@@ -109,4 +115,4 @@
 ---
 
 **原文链接**: [README.md](README.md)  
-**最后同步**: 2026-02-28
+**案例目录同步**: 2026-12-13
